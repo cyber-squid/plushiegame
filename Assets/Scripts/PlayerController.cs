@@ -9,7 +9,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] float deceleration = 15f;
 
     Rigidbody2D rb;
-    Vector2 input;
+    public Vector2 input;
     Vector2 velocity;
 
     void Awake()
