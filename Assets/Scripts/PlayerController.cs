@@ -12,6 +12,8 @@ public class PlayerController : MonoBehaviour
     public Vector2 input;
     Vector2 velocity;
 
+    public bool lockVerticalMovement = false;
+
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -19,10 +21,15 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
-        input = new Vector2(
-            Input.GetAxisRaw("Horizontal"),
-            Input.GetAxisRaw("Vertical")
-        ).normalized;
+        float horizontal = Input.GetAxisRaw("Horizontal");
+        float vertical = Input.GetAxisRaw("Vertical");
+
+        if (lockVerticalMovement)
+        {
+            vertical = 0;
+        }
+
+        input = new Vector2(horizontal, vertical).normalized;
     }
 
     void FixedUpdate()
