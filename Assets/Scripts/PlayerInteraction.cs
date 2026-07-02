@@ -10,7 +10,7 @@ public class PlayerInteraction : MonoBehaviour
 
     void Update()
     {
-        if (Input.GetKeyDown(interactKey))
+        if (Input.GetKeyDown(interactKey) && !DialogueManager.Instance.IsDialogueActive)
         {
             TryInteract();
         }

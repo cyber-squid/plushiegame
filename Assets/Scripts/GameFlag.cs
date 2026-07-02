@@ -5,6 +5,9 @@ public enum GameFlag
 {
     None,
     FoundHorn,
+    GotCane,
+    GotChestKey,
+    OpenedChest,
     UnicornJoined,
     TeddyJoined,
     DinoJoined,

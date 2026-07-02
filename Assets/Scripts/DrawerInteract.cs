@@ -44,6 +44,7 @@ public class DrawerInteract : MonoBehaviour, IInteractable
 
                     GetComponent<BoxCollider2D>().enabled = false;
                     if (shelftoactivate) shelftoactivate.SetActive(true);
+                    this.enabled = false;
                 }
             }
         }

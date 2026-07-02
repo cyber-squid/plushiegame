@@ -7,6 +7,8 @@ public class DialogueManager : MonoBehaviour
 {
     public static DialogueManager Instance;
 
+    public KeyCode dialogueAdvanceKey = KeyCode.E;
+
     [SerializeField] private GameObject dialoguePanel;
     [SerializeField] private TextMeshProUGUI dialogueText;
     [SerializeField] private GameObject continueIndicator;
@@ -39,7 +41,7 @@ public class DialogueManager : MonoBehaviour
             return;
 
         // Advance dialogue with interact key
-        if (Input.GetKeyDown(KeyCode.E))
+        if (Input.GetKeyDown(dialogueAdvanceKey))
         {
             AdvanceDialogue();
         }
